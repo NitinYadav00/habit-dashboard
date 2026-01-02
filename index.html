@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Habit Dashboard</title>
+
+  <!-- Icons -->
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+
+  <!-- Chart -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand" id="brandHome" role="button" tabindex="0" title="Home">
+      <div class="logo">
+        <span data-lucide="layout-dashboard"></span>
+      </div>
+      <div>
+        <div class="brand-title">Habit Dashboard</div>
+        <div class="brand-sub" id="dateLine"></div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a class="navlink" href="#/home" id="navHome">
+        <span data-lucide="home"></span>
+        Home
+      </a>
+      <a class="navlink" href="#/tasks" id="navTasks">
+        <span data-lucide="list-checks"></span>
+        Tasks
+      </a>
+      <a class="navlink" href="#/settings" id="navSettings">
+        <span data-lucide="settings"></span>
+        Settings
+      </a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div id="app"></div>
+  </main>
+
+  <footer class="footer">
+    <div>Saved locally in your browser. Export JSON for backup.</div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    if (window.lucide) window.lucide.createIcons();
+  </script>
+</body>
+</html>
+
